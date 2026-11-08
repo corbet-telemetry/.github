@@ -6,7 +6,7 @@ template for cbrndname repositories.
 The canonical agreement is the neutral
 [Individual Contributor License Agreement](CLA.md). Every published agreement
 revision is preserved under an immutable annotated tag; version 1.0 is
-[`cla-v1.0`](https://github.com/corbet-labs/.github/blob/cla-v1.0/CLA.md).
+[`cla-v1.0`](https://git.corbet.ch/corbet-legal/cla/src/tag/cla-v1.0/CLA.md).
 The `Immutable CLA version tags` repository ruleset blocks updates and deletions
 of every `cla-v*` tag.
 
