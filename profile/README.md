@@ -7,4 +7,4 @@ Product organization for naming and domain management: finding names, holding do
 - `cbrnd` — naming + domain management superproduct (private development shell).
 - `cdmns` — domain portfolio manager: cheapest registrar routing (library + CLI).
 
-Default contribution policy and pull-request template live in this repo's root. External contributions require the exact ICLA v1.0 affirmation per `CONTRIBUTING.md`.
+The pull-request template lives in this repo's root. External contributions require the exact ICLA v1.0 affirmation.

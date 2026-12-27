@@ -25,4 +25,3 @@ body:
         - label: No private hostnames, IPs, user paths, credentials, counterparty data, or secrets are included.
           required: true
 
-# See CONTRIBUTING.md for the CLA affirmation required on PRs.

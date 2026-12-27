@@ -1,6 +1,6 @@
 # cbrndname community health files
 
-This repository provides the default contribution policy and pull-request
+This repository provides the pull-request
 template for cbrndname repositories.
 
 The canonical agreement is the neutral
