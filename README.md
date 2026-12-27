@@ -1,7 +1,7 @@
-# cbrndname community health files
+# corbet-telemetry community health files
 
 This repository provides the pull-request
-template for cbrndname repositories.
+template for corbet-telemetry repositories.
 
 The canonical agreement is the neutral
 [Individual Contributor License Agreement](CLA.md). Every published agreement

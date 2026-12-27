@@ -1,4 +1,4 @@
-# cbrndname
+# corbet-telemetry
 
 Product organization for naming and domain management: finding names, holding domains, cheapest-registrar routing.
 
